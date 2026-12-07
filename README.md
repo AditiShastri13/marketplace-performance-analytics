@@ -37,7 +37,7 @@ The dataset contains information about Brazilian e-commerce transactions, includ
 The raw dataset is not included in this repository. Download it from Kaggle to reproduce the analysis.
 
 ## 🛠️ Tools & Technologies
-|------------------------------------------------------------|
+
 |     Tool             | Purpose                             |
 |----------------------|-------------------------------------|
 | Python               | Data analysis and processing        |
@@ -48,7 +48,6 @@ The raw dataset is not included in this repository. Download it from Kaggle to r
 | Power BI             | Interactive dashboard development   |
 | Jupyter Notebook     | Exploratory data analysis           |
 | Git & GitHub         | Version control and project hosting |
-|------------------------------------------------------------|
 
 ## 🔄 Project Workflow
 
