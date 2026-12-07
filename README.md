@@ -1,5 +1,7 @@
 # 📊 Marketplace Performance Analytics
 
+<img width="1386" height="790" alt="image" src="https://github.com/user-attachments/assets/21955fa0-cc0b-49c8-a07a-8cbfb072f2e5" />
+
 An end-to-end data analytics project exploring the Brazilian E-Commerce Public Dataset by Olist to evaluate marketplace performance, identify sales trends, and generate actionable business insights.
 
 ## 📌 Project Overview
